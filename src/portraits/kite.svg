@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 750">
+  <defs>
+    <linearGradient id="steel" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#fff"/><stop offset="0.3333333333333333" stop-color="#e1f2ff"/><stop offset="0.6666666666666666" stop-color="#819bb9"/><stop offset="1" stop-color="#395681"/></linearGradient>
+    <linearGradient id="night" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#45547c"/><stop offset="0.3333333333333333" stop-color="#172842"/><stop offset="0.6666666666666666" stop-color="#071326"/><stop offset="1" stop-color="#2a3c64"/></linearGradient>
+    <linearGradient id="gold" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#fff4b2"/><stop offset="0.3333333333333333" stop-color="#ffc94d"/><stop offset="0.6666666666666666" stop-color="#f07419"/><stop offset="1" stop-color="#9b3919"/></linearGradient>
+    <linearGradient id="petal" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#ffdded"/><stop offset="0.25" stop-color="#ff69bf"/><stop offset="0.5" stop-color="#ed279b"/><stop offset="0.75" stop-color="#a31589"/><stop offset="1" stop-color="#481266"/></linearGradient>
+    <linearGradient id="plum" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#c55fe5"/><stop offset="0.3333333333333333" stop-color="#662595"/><stop offset="0.6666666666666666" stop-color="#381850"/><stop offset="1" stop-color="#180e32"/></linearGradient>
+    <linearGradient id="lemon" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#fff"/><stop offset="0.3333333333333333" stop-color="#ffffa1"/><stop offset="0.6666666666666666" stop-color="#ffd345"/><stop offset="1" stop-color="#ec6316"/></linearGradient>
+  </defs>
+  <g stroke="#101a35" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Swept primary and secondary flight feathers -->
+    <path fill="url(#plum)" d="M410 460 476 253 632 41 589 252 648 206 590 383 465 519Z"/>
+    <path fill="url(#petal)" d="M483 319 530 156 632 41 561 286 610 231 559 354 477 424Z"/>
+    <path fill="url(#gold)" d="M490 358 582 154 540 295Z"/>
+    <path fill="url(#plum)" d="M291 532 97 368 8 69 187 259 277 339Z"/>
+    <path fill="url(#petal)" d="M124 344 8 69 187 259 211 380Z"/>
+    <path fill="url(#steel)" d="M102 226 8 69 152 223 201 359Z"/>
+    <path fill="url(#lemon)" d="M168 327 66 158 131 234Z"/>
+    <path fill="url(#plum)" d="M265 531 89 457 8 291 174 378 171 325 268 393Z"/>
+    <path fill="url(#petal)" d="M219 467 81 411 8 291 158 374Z"/>
+    <path fill="url(#gold)" d="M158 406 33 326 130 375Z"/>
+    <!-- Streamers and legs -->
+    <path fill="url(#petal)" d="M238 526Q168 534 3 449l62 81-56 1 168 68L5 660q166-11 253-72Z"/>
+    <path fill="#fff1c6" stroke="none" d="M14 463Q164 562 255 540L70 530Z"/>
+    <path fill="url(#night)" d="M203 492 327 462 348 565Q556 471 565 571L592 766 416 767 391 674 276 724 261 775 78 775 93 627Z"/>
+    <path fill="url(#plum)" d="M359 586Q519 483 560 549l-78 65-202 89Z"/>
+    <path fill="url(#petal)" d="M430 672 461 602 558 544 591 593 618 747 519 767 495 694Z"/>
+    <path fill="url(#steel)" d="M481 599 558 544 559 587 461 652Z"/>
+    <path fill="url(#lemon)" d="M507 644 581 596 539 668Z"/>
+    <path fill="url(#petal)" d="M72 761 66 671 102 608 198 554 297 628 262 689 193 764Z"/>
+    <path fill="url(#steel)" d="M66 671 102 608 198 554 134 641 130 687 72 761Z"/>
+    <path fill="#fe7fc1" stroke="none" d="M94 724 197 603 267 634 180 640Z"/>
+    <!-- Upper body, far arm -->
+    <path fill="url(#night)" d="M380 314 470 327 487 405 559 346 620 386 517 515 410 454Z"/>
+    <path fill="url(#petal)" d="M492 419 518 331 562 306 645 353 589 436 524 474Z"/>
+    <path fill="url(#gold)" d="M504 416 565 320 593 338 542 420Z"/>
+    <path fill="url(#night)" d="M551 303 575 242 633 239 657 274 646 316 614 342Z"/>
+    <path fill="url(#steel)" d="M566 282 579 247 599 241 601 296 619 244 649 261 635 302 605 315Z"/>
+    <path fill="url(#lemon)" d="M592 326 619 290 652 287 644 311 619 340Z"/>
+    <path fill="url(#plum)" d="M312 206 422 233 430 301 472 343 464 394 371 475 341 563 278 599 170 521 222 384Z"/>
+    <path fill="url(#steel)" d="M250 321 347 289 416 330 442 301 483 356 467 410 379 466 271 422Z"/>
+    <path fill="url(#petal)" d="M277 331 373 347 417 383 440 336 473 359 432 427 362 427 290 398Z"/>
+    <path fill="url(#gold)" d="M352 357 417 383 437 353 425 408 397 410Z"/>
+    <path fill="url(#night)" d="M214 424 375 470 346 510 198 461Z"/>
+    <path fill="url(#gold)" d="M184 509 211 456 292 512 358 494 349 534 279 551Z"/>
+    <path fill="url(#lemon)" d="M264 511 304 496 328 527 283 565Z"/>
+    <!-- Collar -->
+    <path fill="url(#petal)" d="M111 141 309 222 398 283 466 266 424 340 283 316 212 278Z"/>
+    <path fill="url(#gold)" d="M111 141 338 265 239 240Z"/>
+    <!-- Falcon helmet, swept crown, recessed eye and beak -->
+    <path fill="url(#plum)" d="M254 107 350 77 438 109 470 165 455 231 399 293 319 253 254 191Z"/>
+    <path fill="url(#night)" d="M315 139 442 138 461 178 436 229 395 263 343 238Z"/>
+    <path fill="url(#petal)" d="M271 173 193 111 107 5 299 72 222 4 398 69 469 134 481 181 371 163Z"/>
+    <path fill="url(#steel)" d="M325 101 222 4 398 69 469 134 404 108Z"/>
+    <path fill="#fff1f7" stroke="none" d="M124 17 299 72 372 131 268 85Z"/>
+    <path fill="url(#gold)" d="M146 62 345 137 471 165 426 182 299 156Z"/>
+    <path fill="url(#lemon)" stroke="#ec733b" d="M347 169 440 192 393 206 371 198Z"/>
+    <path fill="#fff" stroke="none" d="M361 177 426 192 393 198Z"/>
+    <path fill="url(#gold)" d="M456 169 504 224 493 269 469 241 417 235Z"/>
+    <path fill="url(#lemon)" d="M456 169 504 224 469 211 417 235Z"/>
+    <path fill="url(#steel)" d="M318 190 371 231 448 234 408 292 345 272 294 224Z"/>
+    <path fill="url(#plum)" d="M326 211 410 261 430 249 407 278 360 264Z"/>
+    <path fill="url(#petal)" d="M340 174 208 142 266 213 328 240Z"/>
+    <circle cx="305" cy="191" r="43" fill="url(#night)"/>
+    <circle cx="305" cy="191" r="33" fill="url(#gold)"/>
+    <circle cx="305" cy="191" r="24" fill="url(#plum)"/>
+    <path fill="url(#lemon)" d="M282 182 325 185 307 209 305 194Z"/>
+    <!-- Leading shoulder and outstretched arm -->
+    <path fill="url(#night)" d="M288 308 219 329 135 461 124 521 181 543 262 454 328 406Z"/>
+    <path fill="url(#petal)" d="M147 410 169 321 134 253 283 281 339 343 291 411 221 376Z"/>
+    <path fill="url(#steel)" d="M134 253 283 281 339 343 260 317 193 324Z"/>
+    <path fill="url(#lemon)" d="M174 311 267 349 183 345 147 410Z"/>
+    <path fill="url(#plum)" d="M101 515 123 430 202 403 268 493 244 576 153 598Z"/>
+    <path fill="url(#petal)" d="M111 466 100 356 204 414 245 490 204 533 143 536Z"/>
+    <path fill="url(#steel)" d="M100 356 204 414 245 490 195 449 167 450Z"/>
+    <path fill="url(#gold)" d="M123 418 175 457 184 513 152 499Z"/>
+    <path fill="url(#night)" d="M158 520 225 498 290 523 316 590 267 643 206 616 181 576Z"/>
+    <path fill="url(#steel)" d="M190 535 231 515 272 526 294 554 254 570Z"/>
+    <path fill="url(#petal)" d="M212 587 258 555 321 572 379 568 313 612 259 608 289 635 329 638 299 661 240 646Z"/>
+    <path fill="url(#lemon)" d="M261 566 333 574 284 590Z"/>
+  </g>
+</svg>

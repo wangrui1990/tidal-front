@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+.env
+.env.*
+.iuiu/
+/github_key
+*.ppk
+*.pem
+*.key

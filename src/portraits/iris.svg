@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 750">
+  <defs>
+    <linearGradient id="steel" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#fff"/><stop offset="0.3333333333333333" stop-color="#e1f2ff"/><stop offset="0.6666666666666666" stop-color="#819bb9"/><stop offset="1" stop-color="#395681"/></linearGradient>
+    <linearGradient id="night" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#45547c"/><stop offset="0.3333333333333333" stop-color="#172842"/><stop offset="0.6666666666666666" stop-color="#071326"/><stop offset="1" stop-color="#2a3c64"/></linearGradient>
+    <linearGradient id="gold" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#fff4b2"/><stop offset="0.3333333333333333" stop-color="#ffc94d"/><stop offset="0.6666666666666666" stop-color="#f07419"/><stop offset="1" stop-color="#9b3919"/></linearGradient>
+    <linearGradient id="jade" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#a6fff2"/><stop offset="0.25" stop-color="#36edc7"/><stop offset="0.5" stop-color="#0caea5"/><stop offset="0.75" stop-color="#006184"/><stop offset="1" stop-color="#1a2853"/></linearGradient>
+    <linearGradient id="porcelain" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#fffffe"/><stop offset="0.25" stop-color="#fbfff2"/><stop offset="0.5" stop-color="#d0ecef"/><stop offset="0.75" stop-color="#7ab3cc"/><stop offset="1" stop-color="#43739c"/></linearGradient>
+    <linearGradient id="opal" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#fff"/><stop offset="0.3333333333333333" stop-color="#fffe9c"/><stop offset="0.6666666666666666" stop-color="#f8d74d"/><stop offset="1" stop-color="#e69213"/></linearGradient>
+    <linearGradient id="abyss" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#23889b"/><stop offset="0.5" stop-color="#0b486a"/><stop offset="1" stop-color="#101b38"/></linearGradient>
+  </defs>
+  <g stroke="#101a35" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Orbital crown -->
+    <g fill="none" transform="rotate(-22 320 252)">
+      <circle cx="320" cy="252" r="212" stroke="#007d87" stroke-width="17"/>
+      <circle cx="320" cy="252" r="211" stroke="#ffce56" stroke-width="11" stroke-dasharray="246 12 120 6 27 5"/>
+      <circle cx="320" cy="252" r="203" stroke="white" stroke-width="3"/>
+      <circle cx="320" cy="252" r="182" stroke="#28bbb4" stroke-width="3" stroke-dasharray="4 9"/>
+      <path d="M320 4l12 36-12 38-13-38zM68 252l39-14 35 14-35 14zM535 217l17 35-17 33-14-33z" fill="url(#opal)" stroke="#176c81"/>
+    </g>
+    <path d="M90 754Q211 293 338 226q155 21 221 526z" fill="url(#abyss)"/>
+    <!-- Cascading panels -->
+    <path fill="url(#jade)" d="M280 127Q105 177 143 398q-5 88-123 180 158-22 229-158l77-177z"/>
+    <path fill="url(#porcelain)" d="M230 175Q100 246 133 380q3 110-108 156 88-9 140-80l-9 51q108-113 79-224z"/>
+    <path d="M192 245q-80 214-6 175l104-82z" fill="url(#abyss)"/>
+    <path d="M329 304q171-87 238-192-14 130-96 182l92-30q-28 69-111 81l84 10-91 54z" fill="url(#porcelain)"/>
+    <path fill="url(#jade)" stroke="none" d="M406 308q131-93 161-196-33 145-161 196zm30 19 116-52-51 44z"/>
+    <path d="M327 341Q469 231 519 59q-19 165-150 291M266 339Q160 144 98 133l121 227z" fill="url(#gold)"/>
+    <path d="M280 332l41-111 52 25 31 101-82 67z" fill="url(#abyss)"/>
+    <path fill="url(#porcelain)" d="M185 324Q37 247 26 158q-8 147 81 202l-99-47q26 100 135 143l-78-3 90 62 157-98z"/>
+    <path fill="url(#jade)" d="M40 211Q53 343 201 392 90 322 40 211ZM24 337l102 81q-69-14-102-81z"/>
+    <path d="M154 749Q58 560 197 383l48-38 108 32 74-49 72 101-23 111-48 210z" fill="url(#jade)"/>
+    <path d="M251 361l68 73 58 273 89-160 6-172-51-51-46 34z" fill="url(#abyss)"/>
+    <path d="M320 421l51-93 92-25-59 106-33 181z" fill="url(#gold)"/>
+    <path d="M400 397l-31 157-20-139 27-48 59-37z" fill="url(#jade)"/>
+    <path d="M341 422Q232 302 200 317q-97 6-120 90 95-44 123 9l103 135 61 133z" fill="url(#porcelain)"/>
+    <path d="M116 382q46-67 117-42l84 92-98-49-33-20z" fill="white" stroke="none"/>
+    <path d="M189 391Q300 419 361 648l-24-62-99-126z" fill="url(#gold)"/>
+    <path d="M377 655l58-275 35-59 32 75q-52-4-61 53z" fill="url(#porcelain)"/>
+    <path d="M299 391l49 28 14-74 16 47-11 88z" fill="url(#gold)"/>
+    <path d="M352 401l-25 40 34 46 25-54z" fill="url(#opal)" stroke="#fffbd8" stroke-width="5"/>
+    <path d="M355 418l-8 19 13 27-1-28z" fill="white" stroke="none"/>
+    <!-- Long jade shrine mask in three-quarter profile -->
+    <path d="M208 227Q207 81 320 88q122 0 115 128l-29 50-37 69-69-35-30 51z" fill="url(#abyss)"/>
+    <path d="M255 152l71-46 89 47 13 76-28 75-32 21-53-23-53-68z" fill="url(#porcelain)"/>
+    <path d="M292 185l70 85 7 55-65-36-42-73z" fill="#8cc6d3" stroke="none"/>
+    <path d="M405 212l-16 50 10 13-31 48 44-33 12-62z" fill="#fff" stroke="none"/>
+    <path d="M291 239l69 14-18 16-29-9zm101 10 32-25-13 29-16 9z" fill="#09354d"/>
+    <path d="M310 250l40 7-13 4-20-5zm89 1 15-13-4 10-12 8z" fill="#fff69b" stroke="none"/>
+    <path d="M331 284l39 21 25-25-25 40z" fill="url(#gold)" stroke="#9b733a" stroke-width="1.6"/>
+    <path fill="url(#jade)" d="M179 209Q178 95 303 81l55 16 41-31 44 65-13 87-44 29-9-41-17 39-89-36-35 32z"/>
+    <path fill="url(#porcelain)" d="M168 133Q271 39 357 109l16 55 25-101 52 94-37 60-7-65-44 67-28-59-54-19z"/>
+    <path d="M174 130q95-70 177-19l19 51-32-36-93-10z" fill="white" stroke="none"/>
+    <path d="M236 145l64 26 65 62-50-14-66-35zM425 180l14-79 40-36-27 119z" fill="url(#gold)"/>
+    <path d="M193 191l-58-58q4 81 91 160l26 80 16-111-16-90z" fill="url(#porcelain)"/>
+    <path d="M148 157l43 43 38 76z" fill="url(#jade)"/>
+    <path d="M218 204l27-19 45 61-42 69-20-31z" fill="url(#gold)"/>
+    <path d="M230 218l17-16 28 45-26 41-15-26z" fill="url(#jade)"/>
+    <path d="M241 220l16 24-6 25-8-19z" fill="#ebffeb" stroke="none"/>
+    <path d="M376 126l25 70-22 53-22-52z" fill="url(#gold)"/>
+    <path d="M377 151l11 45-10 25-10-27z" fill="#faffeb" stroke="none"/>
+    <!-- Open palm holding a prism -->
+    <path d="M87 747l-7-152 58-144 55-31 84 42-15 101 93 110 104-62 93 43-15 98z" fill="url(#abyss)"/>
+    <path d="M42 614q99-64 89-175l51-48 81 27q40 77-68 173l-1-55-65 70z" fill="url(#porcelain)"/>
+    <path d="M87 580l87-139 47-29-43 77z" fill="url(#jade)"/>
+    <path d="M227 704l219-111 77 41-70 115-124 8z" fill="url(#porcelain)"/>
+    <path d="M237 709l159-79 51-11-101 98z" fill="url(#gold)"/>
+    <path d="M466 640l-37-66-5-60 23-28 16 57 62 30 75-16 36-50 21 15-15 61-91 78z" fill="url(#jade)"/>
+    <path d="M474 613l-45-54 3-63 14-11 13 54 36 31zM502 634l65-56 64-22 28-55 10 19-14 63-66 55-69 24z" fill="url(#porcelain)"/>
+    <path d="M434 618l70 41 90-13-57 45-84-33z" fill="url(#gold)"/>
+    <ellipse cx="549" cy="459" rx="107" ry="38" transform="rotate(-19 549 459)" stroke="#fffed0" stroke-width="6" fill="none"/>
+    <path fill="url(#opal)" stroke="#087878" d="M546 359l21 66 59 27-56 29-21 68-24-68-57-23 57-32z"/>
+    <path fill="#fffbeb" stroke="none" d="M546 359l2 99-80 0 57-32zm3 190-1-91 78-6-56 29z"/>
+    <path d="M548 420l18 34-18 42-19-39z" fill="white" stroke="#fff8ca"/>
+    <path fill="#fff59f" d="M109 116l8 26 24 7-23 10-9 22-7-22-22-10 21-7zM591 295l7 23 25 12-25 7-7 22-10-22-22-7 23-12z" stroke="#ad812f"/>
+  </g>
+</svg>

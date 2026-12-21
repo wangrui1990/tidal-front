@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#102b4c" />
+    <title>潮汐前线 · TIDAL FRONT</title>
+    <link rel="icon" href="/src/mark.svg" />
+    <link rel="manifest" href="https://11i.xyz/api/pwa/proj_a7090aa5b24e3cf2/manifest.webmanifest" />
+  </head>
+  <body>
+    <main id="lobby">
+      <header>
+        <div class="brand">
+          <img src="/src/mark.svg" alt="" />
+          <div>潮汐前线<small>TIDAL FRONT</small></div>
+        </div>
+        <div class="tools">
+          <button id="friends-room" aria-label="好友房间" title="好友房间" data-icon="friends"></button>
+          <button id="sound" aria-label="声音"></button>
+          <button id="help" aria-label="操作说明" title="操作说明" data-icon="keyboard"></button>
+          <button id="settings" aria-label="游戏设置" title="游戏设置" data-icon="cog"></button>
+        </div>
+      </header>
+      <div class="stage-art" aria-hidden="true">
+        <div class="stripes"></div>
+        <div class="radar"></div>
+        <div id="poster"></div>
+      </div>
+      <div class="caption">
+        <div id="class-tag"></div>
+        <div id="callsign"></div>
+      </div>
+      <section class="deployment">
+        <div class="tagline"><i></i> 真人 5V5 <span>/</span> 运载攻防</div>
+        <h1>选择英雄</h1>
+        <div id="heroes" role="group" aria-label="选择英雄"></div>
+        <div class="summary">
+          <div class="loadout"><strong id="weapon"></strong><span id="primary"></span><b id="hp"></b></div>
+          <div id="abilities"></div>
+          <div id="hint"></div>
+        </div>
+        <div class="launch">
+          <button class="go" id="play-button">快速开始 <i data-icon="play"></i></button>
+          <button class="go" id="practice"><i data-icon="bot"></i> 人机练习</button>
+        </div>
+        <div id="error" role="alert"></div>
+      </section>
+      <footer>
+        <div><i data-icon="map"></i>云帆港 <span>/</span> <i data-icon="car"></i> 运载目标</div>
+        <div><kbd>1 – 5</kbd>选择英雄 <kbd>Enter</kbd>快速开始</div>
+      </footer>
+    </main>
+    <section id="arena" hidden>
+      <div id="game-stage"></div>
+      <div id="labels"></div>
+      <div id="health-fx"></div>
+      <div id="direction"></div>
+      <div id="objective">
+        <div id="score"></div>
+        <div id="track"><i></i><b></b><b></b><em></em></div>
+        <div id="status"></div>
+      </div>
+      <button id="pause" title="比赛菜单" aria-label="比赛菜单" data-icon="pause"></button>
+      <div id="performance"></div>
+      <div id="feed"></div>
+      <div id="banner"></div>
+      <div id="mark"></div>
+      <div id="confirm"></div>
+      <div id="notice"></div>
+      <div id="player">
+        <div id="avatar"></div>
+        <div>
+          <div id="name"></div>
+          <div id="health"></div>
+          <div id="meter"><i></i></div>
+        </div>
+      </div>
+      <div id="bar"></div>
+      <div id="ammo"></div>
+      <div id="board" hidden></div>
+    </section>
+    <div id="social"></div>
+    <dialog id="dialog"><div id="modal"></div></dialog>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

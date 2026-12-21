@@ -1,0 +1,23 @@
+{
+  "name": "tidal-front",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "preview": "vite preview",
+    "lan": "npm run build && npm run preview",
+    "build": "npm run typecheck && vite build",
+    "typecheck": "tsc --noEmit --pretty false"
+  },
+  "dependencies": {
+    "@iuiu-game/sdk": "^0.1.2",
+    "@iuiu-game/ui": "^0.1.4",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.180.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.12"
+  }
+}

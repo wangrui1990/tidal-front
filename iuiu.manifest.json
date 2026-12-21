@@ -1,0 +1,39 @@
+{
+  "$schema": "https://11i.xyz/schemas/iuiu-manifest.v1.json",
+  "name": "潮汐前线 · TIDAL FRONT",
+  "shortName": "潮汐前线",
+  "tagline": "五名英雄，两轮攻守。和队友一起把运载车送出云帆港。",
+  "description": "在云帆港展开第一人称 5v5 运载战。快速开始优先匹配 10 名真人，等待满 1 分钟可选择与 AI 组队，或继续等待真人。红蓝两队随机均衡分配，空位由 AI 补齐。也可以前往人机练习挑战三档难度，或从右上角的好友房间邀请朋友组队。两轮攻守结束后按运载距离与剩余时间决胜。推荐使用桌面 Chrome 或 Edge 和键鼠游玩。",
+  "controls": "WASD 移动，鼠标瞄准，左键攻击，右键使用特殊能力。空格跳跃，R 装填，E / Shift 施放技能，Q 终极技能，Tab 查看战绩，Esc 打开菜单。未锁定鼠标时按住鼠标拖动视角。",
+  "genre": "arcade",
+  "tags": [
+    "arcade",
+    "multiplayer",
+    "fps",
+    "co-op",
+    "3d"
+  ],
+  "orientation": "landscape",
+  "ageRating": "teen",
+  "themeColor": "#176af0",
+  "splashBgColor": "#102b4c",
+  "assets": {
+    "icon": "./public/icon.png",
+    "cover": "./listing/cover.jpg",
+    "screenshots": [
+      "./listing/selection.jpg",
+      "./listing/escort.jpg"
+    ]
+  },
+  "build": {
+    "dir": "./dist",
+    "entryFile": "index.html",
+    "uiMode": "overlay",
+    "autoInjectSdk": true
+  },
+  "distribute": {
+    "channels": "all_enabled",
+    "runPreflight": true,
+    "autoDistribute": true
+  }
+}

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 750">
+  <defs>
+    <linearGradient id="steel" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#fff"/><stop offset="0.3333333333333333" stop-color="#e1f2ff"/><stop offset="0.6666666666666666" stop-color="#819bb9"/><stop offset="1" stop-color="#395681"/></linearGradient>
+    <linearGradient id="night" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#45547c"/><stop offset="0.3333333333333333" stop-color="#172842"/><stop offset="0.6666666666666666" stop-color="#071326"/><stop offset="1" stop-color="#2a3c64"/></linearGradient>
+    <linearGradient id="gold" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#fff4b2"/><stop offset="0.3333333333333333" stop-color="#ffc94d"/><stop offset="0.6666666666666666" stop-color="#f07419"/><stop offset="1" stop-color="#9b3919"/></linearGradient>
+    <linearGradient id="grape" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#ead9ff"/><stop offset="0.25" stop-color="#ae6aff"/><stop offset="0.5" stop-color="#7735ed"/><stop offset="0.75" stop-color="#431ead"/><stop offset="1" stop-color="#230c54"/></linearGradient>
+    <linearGradient id="lime" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#faffdf"/><stop offset="0.3333333333333333" stop-color="#d5ff45"/><stop offset="0.6666666666666666" stop-color="#6cde30"/><stop offset="1" stop-color="#16ac78"/></linearGradient>
+    <linearGradient id="screen" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#4d5693"/><stop offset="0.3333333333333333" stop-color="#151338"/><stop offset="0.6666666666666666" stop-color="#090c22"/><stop offset="1" stop-color="#142351"/></linearGradient>
+    <linearGradient id="hood" x1="24%" x2="62%" y2="100%"><stop offset="0" stop-color="#664196"/><stop offset="0.3333333333333333" stop-color="#381d68"/><stop offset="0.6666666666666666" stop-color="#171332"/><stop offset="1" stop-color="#100e27"/></linearGradient>
+  </defs>
+  <g stroke="#101a35" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Antennae and spring-loaded headphones -->
+    <path d="M232 175L183 53M418 165l89-84" fill="none" stroke-width="16"/>
+    <circle cx="182" cy="51" r="25" fill="url(#lime)"/><circle cx="507" cy="79" r="19" fill="url(#grape)"/>
+    <path d="M138 249C132 6 504-8 517 206" stroke="#27144a" stroke-width="53" fill="none"/>
+    <path d="M138 243C132 6 504-8 517 206" stroke="url(#grape)" stroke-width="43" fill="none"/>
+    <path d="M183 124C260 20 422 49 471 107" stroke="#eff1ff" stroke-width="6" fill="none"/>
+    <path fill="url(#hood)" d="M182 300Q45 231 52 386q-42 83 93 155l73 213h319l16-191q161-100 27-249z"/>
+    <path fill="url(#grape)" d="M184 531Q8 407 68 313Q144 227 345 404q168-149 251-62 75 88-86 185l-182 61z"/>
+    <path fill="url(#hood)" d="M93 322Q204 257 347 413q219-175 245-47Q542 470 399 490T93 322z"/>
+    <path fill="url(#lime)" d="M75 321Q128 260 258 342q-144-54-183-21zm417 19q71-48 104 6l-19-6-5 15-15-11z"/>
+    <g transform="rotate(-10 347 268)">
+      <rect x="443" y="192" width="110" height="187" rx="50" fill="url(#night)" stroke-width="6"/>
+      <rect x="468" y="195" width="81" height="171" rx="39" fill="url(#lime)"/>
+      <path fill="url(#grape)" d="M132 212Q145 124 270 112l134 5q104 4 110 112l-7 88q-11 92-101 96l-137 1Q111 427 132 212Z"/>
+      <path fill="url(#steel)" d="M173 207q6-66 119-75l146 9q84 15 76 112l-9 74q-10 72-79 75l-154 1q-89-4-97-84z"/>
+      <rect x="211" y="161" width="296" height="216" rx="83" stroke="#361f66" stroke-width="7" fill="url(#screen)"/>
+      <path d="M229 242q5-65 77-67l105 1q55 0 69 32-146-39-251 34z" fill="#accafc" opacity=".5" stroke="none"/>
+      <path d="M251 330q25 33 88 18h89q35 0 54-40" fill="none" stroke="#5838b5" stroke-width="7"/>
+      <path d="M268 270q20-71 60-17M410 248q26-56 51 15" fill="none" stroke="#b8ff39" stroke-width="18"/>
+      <path d="M279 264q16-48 44-16m95-4q17-34 37 10" stroke="#efffd8" fill="none" stroke-width="5"/>
+      <path d="M333 291q35 13 74-5-25 90-74 5z" fill="url(#lime)" stroke="none"/>
+      <path d="M340 298q33 8 60-6" stroke="white" stroke-width="4"/>
+      <path d="M261 301l5-9m9 12 6-12m166-4 4-9m10 10 4-10" stroke="#ff75bc" stroke-width="6"/>
+      <g transform="translate(155 263) rotate(-3)">
+        <ellipse rx="83" ry="103" fill="url(#night)" stroke-width="6"/>
+        <ellipse cx="-12" rx="72" ry="97" fill="url(#lime)"/>
+        <ellipse cx="-16" rx="59" ry="78" fill="url(#grape)"/>
+        <ellipse cx="-17" rx="43" ry="64" fill="url(#hood)"/>
+        <path fill="url(#lime)" d="M-11-47l-30 49h20l-6 43L8-10h-19z"/>
+      </g>
+      <path d="M191 325q-15 91 104 53" fill="none" stroke="#231739" stroke-width="12"/>
+      <rect x="276" y="355" width="59" height="32" rx="15" fill="url(#grape)"/>
+      <circle cx="321" cy="369" r="8" fill="#bdff5a"/>
+    </g>
+    <!-- Quilt, reactive audio display and drawstrings -->
+    <path d="M223 426q116 64 195 28l109-48 56 171-74 177H111l-60-92 33-131z" fill="url(#grape)"/>
+    <path d="M98 384q77 76 287 105l-50 59q-192-37-259-116z" fill="url(#grape)"/>
+    <path d="M115 422q77 57 230 82" fill="none" stroke="#e1baff" stroke-width="7"/>
+    <path d="M320 566l77-58 116-26 8 123-105 90-90-25z" fill="#211542"/>
+    <rect transform="rotate(-14 414 585)" x="351" y="577" width="10" height="16" rx="5" fill="#5afff3" stroke="none"/>
+    <rect transform="rotate(-14 414 585)" x="367" y="567.5" width="10" height="35" rx="5" fill="#c9ff4e" stroke="none"/>
+    <rect transform="rotate(-14 414 585)" x="383" y="559" width="10" height="52" rx="5" fill="#c9ff4e" stroke="none"/>
+    <rect transform="rotate(-14 414 585)" x="399" y="573" width="10" height="24" rx="5" fill="#5afff3" stroke="none"/>
+    <rect transform="rotate(-14 414 585)" x="415" y="550.5" width="10" height="69" rx="5" fill="#c9ff4e" stroke="none"/>
+    <rect transform="rotate(-14 414 585)" x="431" y="566" width="10" height="38" rx="5" fill="#c9ff4e" stroke="none"/>
+    <rect transform="rotate(-14 414 585)" x="447" y="576.5" width="10" height="17" rx="5" fill="#5afff3" stroke="none"/>
+    <rect transform="rotate(-14 414 585)" x="463" y="562" width="10" height="46" rx="5" fill="#c9ff4e" stroke="none"/>
+    <rect transform="rotate(-14 414 585)" x="479" y="579" width="10" height="12" rx="5" fill="#c9ff4e" stroke="none"/>
+    <path stroke="#d8ff62" stroke-width="9" fill="none" d="M300 490q-93 102-42 183m218-221q86 119 30 175"/>
+    <path d="M187 714l157-75 98 56 77-63 31 120z" fill="url(#hood)"/>
+    <path d="M468 695q180-98 124-222l-74 20-28 118z" fill="url(#grape)"/>
+    <g transform="translate(558 452) rotate(13)">
+      <rect x="-59" y="-46" width="114" height="114" rx="42" fill="url(#night)"/>
+      <rect x="-38" y="-167" width="45" height="154" rx="22" fill="url(#steel)" transform="rotate(-18)"/>
+      <rect x="-4" y="-178" width="45" height="163" rx="23" fill="url(#steel)" transform="rotate(16)"/>
+      <rect x="-43" y="-59" width="108" height="56" rx="27" fill="url(#steel)" transform="rotate(18)"/>
+      <path d="M-47 30Q7 66 60 13l9 48-25 46H-45z" fill="url(#lime)"/>
+      <path d="M-34 6l34 13 33-16" stroke="#e6ff55" stroke-width="9" fill="none"/>
+    </g>
+    <g transform="translate(156 572) rotate(-22)">
+      <ellipse rx="144" ry="159" fill="url(#hood)"/>
+      <ellipse rx="136" ry="151" fill="url(#grape)"/>
+      <ellipse rx="111" ry="126" fill="url(#night)" stroke="#d9ff69" stroke-width="7"/>
+      <ellipse rx="88" ry="102" fill="url(#hood)" stroke="#9478fd" stroke-width="6"/>
+      <ellipse rx="65" ry="76" fill="url(#grape)"/>
+      <ellipse rx="42" ry="47" fill="url(#lime)"/>
+      <path fill="#291651" d="M4-35l-23 36h14l-7 29 32-42H2Z"/>
+      <path fill="none" stroke="white" stroke-width="6" d="M-111-56Q-93-121-20-134"/>
+    </g>
+    <g fill="#e4ff66" stroke="#362461" stroke-width="4">
+      <path d="M81 127l-8-27-29 33 10 2-17 41zM615 165l18-21 1 25 22 13-28 3-16 25-5-26-24-11z"/>
+    </g>
+  </g>
+</svg>

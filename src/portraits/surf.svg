@@ -1,0 +1,93 @@
+<svg viewBox="0 0 670 750" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="mainsurfc" x1="20%" y1="0" x2="60%" y2="100%"><stop offset="0%" stop-color="#44c9ff"/><stop offset="25%" stop-color="#1668ed"/><stop offset="50%" stop-color="#1668ed"/><stop offset="75%" stop-color="#12309a"/><stop offset="100%" stop-color="#101d47"/></linearGradient>
+    <linearGradient id="mainsurfd" x1="20%" y1="0" x2="60%" y2="100%"><stop offset="0%" stop-color="#1668ed"/><stop offset="50%" stop-color="#12309a"/><stop offset="100%" stop-color="#14254a"/></linearGradient>
+    <linearGradient id="mainsurfw" x1="20%" y1="0" x2="60%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="33.333333333333336%" stop-color="#e8f4ff"/><stop offset="66.66666666666667%" stop-color="#98b7dc"/><stop offset="100%" stop-color="#536794"/></linearGradient>
+    <linearGradient id="mainsurfn" x1="20%" y1="0" x2="60%" y2="100%"><stop offset="0%" stop-color="#435d83"/><stop offset="33.333333333333336%" stop-color="#192e51"/><stop offset="66.66666666666667%" stop-color="#071326"/><stop offset="100%" stop-color="#294266"/></linearGradient>
+    <linearGradient id="mainsurfglass" x1="20%" y1="0" x2="60%" y2="100%"><stop offset="0%" stop-color="#295784"/><stop offset="25%" stop-color="#15273f"/><stop offset="50%" stop-color="#070f26"/><stop offset="75%" stop-color="#0d223f"/><stop offset="100%" stop-color="#69a0ba"/></linearGradient>
+    <linearGradient id="mainsurfa" x1="20%" y1="0" x2="60%" y2="100%"><stop offset="0%" stop-color="#fff895"/><stop offset="33.333333333333336%" stop-color="#ffa61b"/><stop offset="66.66666666666667%" stop-color="#f7631a"/><stop offset="100%" stop-color="#782423"/></linearGradient>
+  </defs>
+  <g stroke="#0b2342" stroke-linejoin="round" stroke-width="2">
+    <path fill="url(#mainsurfn)" d="M202 494L0 260l20-34 131 42L39 108l141 75 100 137z"/>
+    <path fill="url(#mainsurfc)" d="M165 375L3 241l131 46-61-35 126 17 48 102z"/>
+    <path fill="url(#mainsurfw)" d="M221 284L41 110l128 63 98 109z"/>
+    <path fill="#1668ed" d="M41 110l128 63 68 94-33-9z"/>
+    <path fill="#70fff8" d="M45 113l116 64 13 15-65-31z"/>
+
+    <path fill="url(#mainsurfn)" d="M305 251l120 19 84 96 11 94-80 221-94 82-171-48-86-223 42-124z"/>
+    <path fill="url(#mainsurfd)" d="M389 304l56-48 50 4 71 55 34 96-55 48-84-49z"/>
+    <path fill="url(#mainsurfw)" d="M389 304l56-48 50 4 71 55-56 14-22 45z"/>
+    <path fill="url(#mainsurfc)" d="M495 260l71 55 34 96-48-17-42-65z"/>
+    <path fill="#ff8b24" d="M543 304l23 11 30 84-20-17z"/>
+    <path fill="url(#mainsurfn)" d="M527 407l74-23 56 120-46 65-95-47z"/>
+    <path fill="url(#mainsurfc)" d="M551 395l69 66 16 92-61 34-26-127-35-51z"/>
+    <path fill="url(#mainsurfw)" d="M289 245l85 8 52 43 20 57-170 16-78-98z"/>
+    <path fill="url(#mainsurfn)" d="M256 205l136 38-1 59 18 29-103-9-60-40z"/>
+    <path fill="#6586aa" d="M291 268l74 23 21-5-13 10-77-17zM292 285l75 23 15-5-11 11-77-16z"/>
+    <path fill="url(#mainsurfa)" d="M306 268l20 9 5 42-23-8z"/>
+    <path fill="url(#mainsurfc)" d="M155 315l84-53 128 66 53 1 50-27 41 73-69 175-123 40-126-128z"/>
+    <path fill="url(#mainsurfw)" d="M217 316l130 33 38 48 20 6 79-67 25 39-48 77-53 11-106-42z"/>
+    <path fill="#fff" stroke="none" d="M221 320l122 34 30 30-31-20zM407 406l75-66 8 10z"/>
+    <path fill="url(#mainsurfn)" d="M294 379l69 37 47 9 66-46-26 58-32 20-79-30z"/>
+    <path fill="url(#mainsurfa)" d="M354 403l41-19 28 32-22 55-42-20z"/>
+    <path fill="#15213a" d="M364 411l28-15 22 21-17 38-29-12z"/>
+    <path fill="#70fff8" stroke="none" d="M373 417l18-11 14 12-10 23-19-4z"/>
+    <path fill="#fff" stroke="none" d="M374 418l16-11 9 6-19 12z"/>
+    <path fill="url(#mainsurfd)" d="M186 415l159 71 74 13 57-43-37 107-140 48-123-95z"/>
+    <path fill="url(#mainsurfn)" d="M203 446l138 57 7 21-138-56zM211 482l145 61-13 11-121-37z"/>
+    <path fill="url(#mainsurfw)" d="M234 513l91 58-102 101-51-75zM355 562l53-22 27 21-32 51-54 6z"/>
+    <g transform="">
+      <path fill="url(#mainsurfc)" d="M314 199L214 48l42 23 100 109z"/><path fill="#44c9ff" d="M214 48l42 23 100 109-28-17z"/>
+       <path fill="#132343" d="M333 178L276 39l25 16 65 123z"/><path fill="#1668ed" d="M276 39l25 16 64 118-22-14z"/>
+      <path fill="url(#mainsurfn)" d="M255 127l53-39 66 9 57 61-13 76-39 52-70-18-66-65z"/>
+      <path fill="url(#mainsurfglass)" d="M285 150l133-17 15 31-18 47-32 34-73-28z"/>
+      <g stroke="none"><path fill="#70fff8" d="M320 179l66 10 39-13-12 18-32 11-42-7z"/><path fill="white" d="M336 186l49 7 31-11-6 7-26 10-38-6z"/></g>
+      <path fill="url(#mainsurfw)" d="M280 182l54 25 52 11 36-17-12 48-32 37-46-12-47-42z"/>
+      <path fill="#38537e" d="M286 192l41 25 31 50-31-16-38-22z"/>
+      <path fill="url(#mainsurfn)" d="M350 224l38 2 30-17-15 34-22 22-17-7z"/>
+      <path fill="url(#mainsurfc)" d="M344 242l31 12 11 2 20-20-1 26-27 29-24-13z"/>
+      <path fill="#fff" stroke="none" d="M377 256h9l-8 29z"/>
+      <path fill="url(#mainsurfc)" d="M243 157l14-40 41-32 76-3 41 22 20 56-52 17-64-9-51 26z"/>
+      <path fill="url(#mainsurfw)" d="M263 128l41-38 62-7 29 24 15 43-29 22-39-7-19-25z"/>
+      <path fill="#fff" stroke="none" d="M265 127l48-38 51-4-34 18-7 28z"/>
+      <path fill="url(#mainsurfc)" d="M335 98l29-14 33 25 13 41-30 21-19-48z"/>
+      <path fill="#44c9ff" stroke="none" d="M364 86l31 26 12 37-13-8z"/>
+      <path fill="#132541" d="M337 156l46 8 50-17 16 6-21 15-41 13-55-9-31 10z"/>
+      <path fill="#70fff8" stroke="none" d="M415 115l10 25-15 6-4-11z"/>
+      <path fill="url(#mainsurfn)" d="M229 146l40-22 46 20 16 70-29 39-51-8-26-49z"/>
+      <circle cx="274" cy="190" r="45" fill="url(#mainsurfw)"/><circle cx="274" cy="190" r="35" fill="url(#mainsurfn)"/>
+      <circle cx="274" cy="190" r="26" fill="url(#mainsurfc)"/><circle cx="274" cy="190" r="13" fill="#70fff8"/>
+      <path fill="url(#mainsurfw)" d="M282 187l-14 22-69-27-35-38 56 11z"/>
+      <path fill="url(#mainsurfa)" d="M211 160l41 18-10 15-41-19z"/>
+      <path fill="#70fff8" d="M315 235l21 12 8 15-23-12z"/>
+    </g>
+    <path fill="url(#mainsurfn)" d="M85 402l105 14 54 169-125 116-90-84z"/>
+    <path fill="url(#mainsurfc)" d="M41 414l125-39 20 88-39 64-48 122-71-32 5-154z"/>
+    <path fill="url(#mainsurfw)" d="M40 456l112-20-4 75-97 39-25-16z"/>
+    <path fill="url(#mainsurfa)" d="M53 523l79-32-15 35-72 30z"/>
+    <path fill="url(#mainsurfd)" d="M18 416l29-95 90-73 71 2 73 92-19 96-86 49-136-30z"/>
+    <path fill="url(#mainsurfc)" d="M18 416l29-95 90-73 71 2 73 92-65 59-58 21z"/>
+    <path fill="url(#mainsurfw)" d="M43 330l99-86 69 3 59 64-87-15-88 67-65 9z"/>
+    <path fill="#fff" stroke="none" d="M47 329l97-82 64 3-59 9z"/>
+    <path fill="url(#mainsurfa)" d="M34 372l66-9 80-61 19 1-86 80-83 11z"/>
+    <path fill="url(#mainsurfn)" d="M176 417l51-25 48-42-15 60-74 46z"/>
+    <path fill="#70fff8" stroke="none" d="M195 422l39-24 21-19-8 18-51 37z"/>
+    <path fill="#fff" stroke="none" d="M178 340l31-26 19 3-31 25z"/>
+    <text transform="translate(121 406) skewY(-14) skewX(-12)" font-family="Arial" font-weight="1000" font-size="54" stroke="none" fill="white">03</text>
+    <path fill="url(#mainsurfn)" d="M17 607l163-94 203 126 160-97 61 89-30 132H97z"/>
+    <path fill="url(#mainsurfc)" d="M27 607l115-70 91 2 106 67-111 139-180-50z"/>
+    <path fill="url(#mainsurfw)" d="M27 606l116-75 98 7 45 31-131-5-63 64z"/>
+    <path fill="url(#mainsurfn)" d="M214 659l77-110 155-43 26-41 95-35 69 14 22 99-108 116-99 23-50 71-166-3z"/>
+    <path fill="url(#mainsurfw)" d="M266 610l41-70 146-51 85 40-48 78-129 45z"/>
+    <path fill="url(#mainsurfd)" d="M442 487l31-38 111-36 53 27 15 58-131 46z"/>
+    <path fill="url(#mainsurfc)" d="M467 454l117-41 53 27-123 43z"/>
+    <path fill="url(#mainsurfn)" d="M510 488l128-43 10 53-119 42z"/>
+    <path fill="#70fff8" stroke="none" d="M526 492l101-35 3 15-98 37z"/>
+    <path fill="url(#mainsurfa)" d="M413 502l36-13 86 38-30 24z"/>
+    <path fill="url(#mainsurfn)" d="M296 587l39-42 51-18 62 12-51 34-35-1-41 31z"/>
+    <path fill="url(#mainsurfc)" d="M320 623l174-68 91 6-35 79-87 26-27 87-145-2z"/>
+    <path fill="url(#mainsurfw)" d="M329 637l195-70-19 26-145 68z"/>
+    <path fill="url(#mainsurfn)" d="M387 661l85-38-38 54-70 21z"/>
+    <path fill="#70fff8" stroke="none" d="M405 671l-14 9 13-23 14-7zm28-11-17 8 15-24 16-7z"/>
+    <path stroke="#fff" fill="none" opacity=".68" d="M213 257l53 57m-166 72-60 9M351 352l53 8 75-30M286 601l24-53 80-28M44 610l108-69 70 3"/>
+  </g></svg>

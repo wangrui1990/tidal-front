@@ -1,0 +1,14 @@
+{
+  "name": "潮汐前线 · TIDAL FRONT",
+  "short_name": "潮汐前线 · TIDAL",
+  "start_url": "/wangrui1990/tidal-front?utm_source=pwa",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070910",
+  "theme_color": "#0a0a0a",
+  "description": "潮汐前线 · TIDAL FRONT — Multiplayer Web Game PWA powered by iuiu",
+  "categories": [
+    "games",
+    "entertainment"
+  ]
+}
